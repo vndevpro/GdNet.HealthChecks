@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>GdNet.HealthChecks.RavenDB</RootNamespace>
+    <AssemblyName>GdNet.HealthChecks.RavenDB</AssemblyName>
+    <RepositoryUrl>https://github.com/vndevpro/GdNet.HealthChecks</RepositoryUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Diagnostics.HealthChecks" />
+    <PackageReference Include="RavenDB.Client" />
+  </ItemGroup>
+</Project>

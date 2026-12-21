@@ -1,0 +1,3 @@
+dotnet pack GdNet.HealthChecks.RavenDB/GdNet.HealthChecks.RavenDB.csproj -c Release -p:PackageVersion=6.0.0 -p:GeneratePackageOnBuild=false -p:PackageId=GdNet.HealthChecks.RavenDB
+
+dotnet nuget push .\GdNet.HealthChecks.RavenDB\bin\Release\GdNet.HealthChecks.RavenDB.6.0.0.nupkg --api-key $env:NUGET_API_KEY --source https://api.nuget.org/v3/index.json
